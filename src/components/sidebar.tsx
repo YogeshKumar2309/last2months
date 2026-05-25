@@ -19,7 +19,7 @@ export function Sidebar({ selectedWeek, onSelectWeek, isCompleted }: SidebarProp
   const month2Weeks = syllabus.filter(w => w.month === 2)
 
   return (
-    <aside className="w-72 border-r bg-sidebar flex-shrink-0 flex flex-col h-full">
+    <aside className="w-full md:w-72 border-b md:border-b-0 md:border-r bg-sidebar shrink-0 flex flex-col h-full">
       <div className="p-4 border-b">
         <h1 className="text-xl font-bold text-sidebar-foreground">Syllabus Tracker</h1>
         <p className="text-sm text-muted-foreground mt-1">8-Week Learning Plan</p>

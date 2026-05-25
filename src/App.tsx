@@ -16,14 +16,14 @@ export function App() {
   const currentWeek = syllabus.find(w => w.id === selectedWeek) || syllabus[0]
 
   return (
-    <div className="flex h-screen bg-background">
+    <div className="flex min-h-screen flex-col md:flex-row bg-background">
       <Sidebar
         selectedWeek={selectedWeek}
         onSelectWeek={setSelectedWeek}
         isCompleted={isCompleted}
       />
 
-      <main className="flex-1 flex flex-col min-w-0 overflow-hidden">
+      <main className="flex-1 flex flex-col min-w-0 overflow-auto">
         {/* Header */}
         <header className="border-b bg-card/50 backdrop-blur-sm px-6 py-4 flex items-center justify-between gap-4">
           <div>
@@ -43,7 +43,7 @@ export function App() {
         </div>
 
         {/* Content */}
-        <ScrollArea className="flex-1">
+        <ScrollArea className="flex-1 min-h-0">
           <div className="p-6">
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-2 2xl:grid-cols-3">
               {currentWeek.days.map(day => (
